@@ -1,0 +1,14 @@
+{
+    "idf.currentSetup": "E:\\CodeX_CcSwitch\\ESP-IDF\\.espressif\\v5.5.4\\esp-idf",
+    "idf.flashType": "UART",
+    "idf.port": "COM54",
+    "idf.customExtraVars": {
+        "IDF_TARGET": "esp32s3"
+    },
+    "clangd.path": "C:\\Espressif\\tools\\esp-clang\\esp-19.1.2_20250312\\esp-clang\\bin\\clangd.exe",
+    "clangd.arguments": [
+      "--background-index",
+      "--query-driver=**",
+      "--compile-commands-dir=g:\\S3_Video_Optimize\\Big_Course_Test\\IDF_Code\\Lesson04_DHT_screen_4.3_5.0_7.0\\build"
+    ]
+}
